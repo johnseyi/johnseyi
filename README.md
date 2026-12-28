@@ -10,6 +10,24 @@ Based in **Kampala, Uganda** · Open to international remote roles and relocatio
 
 ## Code you can explore
 
+### [Tegeeza](https://github.com/johnseyi/tegeeza) · Next.js, TypeScript, PostgreSQL
+
+A building maintenance platform. Occupants scan a QR sign to report a problem, managers assign the work, and the person who reported it confirms the fix. PostgreSQL row-level security keeps each organisation's data separate. The database, API and browser tests run in GitHub Actions.
+
+[Database migrations and security tests](https://github.com/johnseyi/tegeeza/tree/main/supabase) · [Performance measurements](https://github.com/johnseyi/tegeeza/blob/main/docs/PERFORMANCE.md)
+
+### [VerseFlow Studio](https://github.com/johnseyi/verseflow-studio) · React, WebAssembly, Perl
+
+Scripture display for live services and OBS. It recognises spoken Bible references on the Mac itself, and automatic display needs two speech recognisers to agree.
+
+[Decision logic](https://github.com/johnseyi/verseflow-studio/blob/main/web/desk.js) · [Race tests](https://github.com/johnseyi/verseflow-studio/blob/main/tests/desk.mjs)
+
+### [Session Ledger](https://github.com/johnseyi/session-ledger) · Python, PostgreSQL, React, MQL5
+
+A read-only journal for MetaTrader 5 demo quotes. It shows when a price is stale, survives restarts without losing or repeating messages, and replays saved sessions with the same result every time.
+
+[Ingestion](https://github.com/johnseyi/session-ledger/blob/main/backend/sessionledger/ingest.py) · [Tests](https://github.com/johnseyi/session-ledger/tree/main/backend/tests)
+
 ### [WellaPath Mobile](https://github.com/Wellapath-org/wellapath-mobile) · Flutter, Dart, Hive
 
 I volunteer on the WellaPath team as the mobile developer. I built the app so health workers can run assessments on the device. If the network is down at launch, the app can start with its last successfully saved configuration.
