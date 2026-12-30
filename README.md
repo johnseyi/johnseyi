@@ -50,7 +50,7 @@ I built a health information exchange prototype with six role-based portals, usi
 
 **Okelcor · Preventing duplicate sales.** A partner can record a sale offline and retry after a dropped connection. The app assigns an ID before the first upload and reuses it on every retry, so the same sale is recorded only once.
 
-**Century Cinemax · Keeping the box office moving.** On a two-person team, I built offline ticket scanning and moved tax invoicing and Mobile Money callbacks into background queues so slow external services don't block the sales desk.
+**Cinema platform in development · Keeping the box office moving.** On a two-person team, I built offline ticket scanning and moved tax invoicing and Mobile Money callbacks into background queues so slow external services don't block the sales desk.
 
 [Read the case studies and see the architecture diagrams](https://johnseyi.github.io/#work)
 
